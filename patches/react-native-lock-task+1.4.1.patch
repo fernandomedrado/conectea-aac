@@ -1,0 +1,13 @@
+diff --git a/node_modules/react-native-lock-task/android/build.gradle b/node_modules/react-native-lock-task/android/build.gradle
+index 51c4922..ce3e28b 100644
+--- a/node_modules/react-native-lock-task/android/build.gradle
++++ b/node_modules/react-native-lock-task/android/build.gradle
+@@ -10,7 +10,7 @@ buildscript {
+     }
+ 
+     dependencies {
+-        classpath("com.android.tools.build:gradle")
++        // classpath("com.android.tools.build:gradle")
+     }
+ }
+ 
